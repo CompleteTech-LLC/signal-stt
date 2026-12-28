@@ -1,0 +1,147 @@
+{
+ "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
+ "evidence": {
+  "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
+  "inputs": {
+   "description": "Convert live microphone audio and uploads to text in a self-hosted web app that keeps the OpenAI key on the server.",
+   "icon_sha256": "76ffbc2257a6bae471a1e551970f5f4bbc5a706a4b3cee434b9b3698ef7c368b",
+   "language": "TypeScript",
+   "license": "MIT",
+   "override_sha256": "694ac99baf19e85c144ce7717a1888944ff6248e961f777f9a7fcfb87e27978d",
+   "owner": "CompleteTech-LLC",
+   "repo": "signal-stt",
+   "topics": [
+    "complete-tech",
+    "completetech",
+    "infrastructure",
+    "nextjs",
+    "openai",
+    "react",
+    "speech-to-text",
+    "typescript"
+   ],
+   "type": "infrastructure",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "c17d7df37b8b2123e2308a6381993fad9cf68bbcab9c7bf7a9e3da8a595b801d"
+   },
+   "assets/banner.jpg": {
+    "sha256": "655efb978aa64fa67385a7e5568266d61661e3390302cec27fd5ce1094bab766"
+   },
+   "docs/images/banner.png": {
+    "sha256": "c5a66f3d5ec87a8d3c5763f76cda3888acaeb1de34d97bf7c0ac0f9b3806ca8f"
+   },
+   "docs/images/card.svg": {
+    "sha256": "4544c62dfaf0ad6ad4ad41512fbe5ebab6c68c8afe9b227af35bf7272283fea7"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "5eeda9c798da97ea4f57b8ee9f483d09738008467769e3564d664cbc7ebd2329",
+ "inputs": {
+  "description": "Convert live microphone audio and uploads to text in a self-hosted web app that keeps the OpenAI key on the server.",
+  "icon_sha256": "76ffbc2257a6bae471a1e551970f5f4bbc5a706a4b3cee434b9b3698ef7c368b",
+  "language": "TypeScript",
+  "license": "MIT",
+  "override_sha256": "694ac99baf19e85c144ce7717a1888944ff6248e961f777f9a7fcfb87e27978d",
+  "owner": "CompleteTech-LLC",
+  "repo": "signal-stt",
+  "topics": [
+   "complete-tech",
+   "completetech",
+   "infrastructure",
+   "nextjs",
+   "openai",
+   "react",
+   "speech-to-text",
+   "typescript"
+  ],
+  "type": "infrastructure",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 155056,
+   "chips": [
+    {
+     "box": [
+      520,
+      243.0,
+      243.5,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "Key stays on the server"
+    },
+    {
+     "box": [
+      775.5,
+      243.0,
+      129.8,
+      38
+     ],
+     "kind": "attr",
+     "source": "meta",
+     "text": "TypeScript"
+    },
+    {
+     "box": [
+      917.3,
+      243.0,
+      63.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "license",
+     "text": "MIT"
+    }
+   ],
+   "fingerprint": "5eeda9c798da97ea4f57b8ee9f483d09738008467769e3564d664cbc7ebd2329",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1264728736,
+   "scale": 2,
+   "sha256": "c5a66f3d5ec87a8d3c5763f76cda3888acaeb1de34d97bf7c0ac0f9b3806ca8f"
+  },
+  "card.svg": {
+   "bytes": 24132,
+   "fingerprint": "5eeda9c798da97ea4f57b8ee9f483d09738008467769e3564d664cbc7ebd2329",
+   "repository_id": 1264728736,
+   "sha256": "4544c62dfaf0ad6ad4ad41512fbe5ebab6c68c8afe9b227af35bf7272283fea7"
+  }
+ },
+ "provenance": {
+  "fingerprint": "5eeda9c798da97ea4f57b8ee9f483d09738008467769e3564d664cbc7ebd2329",
+  "first_run_at": "2026-12-28T23:45:45Z",
+  "last_changed_at": "2026-12-28T23:45:45Z",
+  "last_run_at": "2026-12-28T23:45:45Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "assets/banner.jpg",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "CompleteTech-LLC/signal-stt",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
